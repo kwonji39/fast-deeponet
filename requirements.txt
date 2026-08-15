@@ -1,0 +1,5 @@
+# Reported runs used Python 3.13.9 on CPU.
+numpy>=1.24        # tested with 2.4.6
+scipy>=1.10        # tested with 1.16.3
+torch>=2.0         # tested with 2.12.0
+matplotlib>=3.7    # tested with 3.10.9
